@@ -41,7 +41,19 @@ their budget back.
 ![Marketing Performance Dashboard](02-marketing-dashboard/dashboard_preview.png)
 
 ### 3. SQL Customer Analysis
-Coming soon — repeat vs one-time customers, churn risk and lifetime value.
+Analysed 14,359 sample orders from 3,800 customers (Jan 2024–Nov 2026) with
+SQL — CTEs and window functions — to find which customers create value and
+which are quietly leaving.
+
+- Repeat rate 60.7%; median second order after 73 days
+- Top 20% of customers produced 60.4% of revenue
+- Champions: 18.1% of customers, 49.1% of revenue; cohort month-1 retention 16.3%
+
+[Case study](03-sql-customer-analysis/case-study.md) ·
+[SQL queries](03-sql-customer-analysis/analysis_queries.sql) ·
+[Excel dashboard](03-sql-customer-analysis/sql_customer_analysis.xlsx)
+
+![SQL Customer Analysis Dashboard](03-sql-customer-analysis/dashboard_preview.png)
 
 ## Contact
 
