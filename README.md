@@ -26,7 +26,19 @@ regions and channels actually make profit.
 ![E-commerce Sales Dashboard](01-ecommerce-sales-dashboard/dashboard_preview.png)
 
 ### 2. Marketing Performance Dashboard
-Coming soon — ad spend, ROAS and channel profitability.
+Analysed 18 months of sample campaign data (8,190 daily rows, Jan 2025–Jun 2026)
+across Meta, Google, TikTok, Email and Organic to find which campaigns earn
+their budget back.
+
+- Spend BDT 1.51 crore, revenue BDT 5.63 crore, blended ROAS 3.74x, CPA BDT 968
+- Campaigns below 2.0x ROAS burned BDT 37.4 lakh — 24.8% of the budget
+- Best scalable campaign: Search - Brand at 8.22x ROAS
+
+[Case study](02-marketing-dashboard/case-study.md) ·
+[SQL queries](02-marketing-dashboard/analysis_queries.sql) ·
+[Excel dashboard](02-marketing-dashboard/marketing_performance_dashboard.xlsx)
+
+![Marketing Performance Dashboard](02-marketing-dashboard/dashboard_preview.png)
 
 ### 3. SQL Customer Analysis
 Coming soon — repeat vs one-time customers, churn risk and lifetime value.
